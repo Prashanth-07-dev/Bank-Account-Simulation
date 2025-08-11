@@ -99,8 +99,9 @@ public class BankSimulation {
                 default:
                     System.out.println("❌ Invalid choice. Please try again.");
             }
-        } while (choice != 5); // Repeat until user chooses Exit
+        } while (choice != 5); 
 
         sc.close(); 
     }
 }
+
